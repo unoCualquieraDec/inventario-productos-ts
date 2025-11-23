@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "target": "es6",
+        "module": "es6",
+        "lib": ["es2015", "dom"],
+        "rootDir": "src",
+        "outDir": "public/js",
+        "strict": false
+    }
+}
